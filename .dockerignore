@@ -1,0 +1,10 @@
+node_modules
+dist
+.pnpm-store
+.git
+.gitignore
+*.log
+.env
+.env.*
+.DS_Store
+.cursor
